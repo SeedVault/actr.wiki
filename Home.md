@@ -1,4 +1,4 @@
-# Welcome to the .ACTR wiki!
+# Welcome to the .ACTR Wiki!
 ACTR is part of the [SEED Token Project](https://seedtoken.io). This is a sneak preview - there is more to come.
 
 [Connect with us wherever you are](https://github.com/SeedVault/SEEDtoken-IP/wiki/Connect)
