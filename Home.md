@@ -1,6 +1,9 @@
 # Welcome to the .ACTR Wiki!
 ACTR is part of the [SEED Token Project](https://seedtoken.io). This is a sneak preview - there is more to come.
 
+### What is ACTR
+The .ACTR project is a 3D presentation standard for avatars. It is a method of generating real-time avatar animation from natural language generation models (NLP).
+
 [Connect with us wherever you are](https://github.com/SeedVault/SEEDtoken-IP/wiki/Connect)
 
 ### About the SEED Token Project
