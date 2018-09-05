@@ -15,3 +15,5 @@ From day one, Botanic (through Seed Vault Ltd.) will ‘seed’ the SEED Network
 
 This repository is just the beginning of a process, in which we will open source more parts of the otherwise proprietary bot framework/CUI toolkit and many other bot and AI components. 
 
+.
+
